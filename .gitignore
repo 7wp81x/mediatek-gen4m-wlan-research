@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*.ko
+*.bin
+.DS_Store
+private/
