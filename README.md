@@ -97,4 +97,4 @@ All MAC addresses, SSIDs, lab subnet values, and other local identifiers in this
 
 ## License
 
-[`LICENCE.md`](MIT)
+[`MIT`](LICENCE.md)
